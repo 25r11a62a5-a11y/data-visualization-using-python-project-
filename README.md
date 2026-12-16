@@ -4,7 +4,7 @@
 
 ### B.Tech  College Project
 
-A simple web application to manage stock investment holdings, track portfolio values, understand basic investment risk, and **visualize portfolio data with charts** — built with **Node.js**, **Express.js**, **MySQL**, and plain HTML/CSS/JavaScript.
+A simple web application to manage stock investment holdings, track portfolio values, understand basic investment risk, and **visualize portfolio data with charts** — built with **MySQL**.
 
 > ⚠️ All stock prices are **illustrative sample data**. This project does not connect to any live market feed.
 
